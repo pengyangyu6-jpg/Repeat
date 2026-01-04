@@ -1,0 +1,6 @@
+
+{
+  "name": "YouTube 極速重複播放器",
+  "description": "這是一款專為 YouTube 影片設計的自動重複播放工具，支援自定義片段循環與全片自動重播，幫助您快速進行反覆觀看或測試。",
+  "requestFramePermissions": []
+}
